@@ -1,0 +1,119 @@
+# React Native
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+*.log
+
+# Metro bundler cache
+.expo/
+.expo-shared/
+.expo-packager-cache/
+.expo-cache/
+metro-cache/
+bundles/
+
+# Babel
+.babelrc
+.babelrc.js
+.babel.config.js
+.babel.cache
+
+# Environment files
+.env
+.env.*.local
+.env.local
+
+# iOS
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+ios/*.xcodeproj/*
+!ios/*.xcodeproj/project.pbxproj
+!ios/*.xcodeproj/xcshareddata/
+ios/*.xcworkspace/
+ios/DerivedData/
+ios/.DS_Store
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/build/
+android/build/
+android/captures/
+android/.settings/
+android/.DS_Store
+android/app/release/
+
+# Gradle
+.gradle/
+build/
+*.gradle
+!android/build.gradle   
+!android/app/build.gradle
+
+# keystore files (penting!)
+*.jks
+*.keystore
+
+# macOS junk
+.DS_Store
+*.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# VSCode
+.vscode/
+.history/
+
+# JetBrains IDEs (WebStorm, IntelliJ)
+.idea/
+*.iml
+
+# Watchman
+.watchmanconfig
+
+# Fastlane (optional, remove if using Fastlane)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Xcode generated
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+
+# Cache
+.cache/
+tmp/
+temp/
+dist/
+build/
+
+# Bundled iOS/Android assets
+*.apk
+*.aab
+*.app
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Hermes
+*.hbc
+*.cjs
+
+# CocoaPods
+ios/Pods/
+
